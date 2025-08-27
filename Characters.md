@@ -24,6 +24,8 @@
 ## Floof
 ## Biller
 ## DJ
+## Puris
+## Luna
 ## El Silly
 ## Curler
 ## Gattttto
