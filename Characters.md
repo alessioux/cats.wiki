@@ -14,3 +14,23 @@
 ## Gatttto
 ## Meowgserfluf
 ## Meowguhtzelrwarthaznata
+## Purreious
+## Bigu
+## King Charles Horseman Blugterman Wasser Shaisaerten IIi
+## Miauzi
+## Silly
+## Blud
+## Flufzer
+## Floof
+## Biller
+## DJ
+## El Silly
+## Curler
+## Gattttto
+## Loafer
+## Chonk
+## Charler
+## Stretcher
+## Flufis
+## Kat
+## Bluer
