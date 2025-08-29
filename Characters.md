@@ -328,3 +328,47 @@ Billy was the third character added to the game. It is a gray and white cat that
 -
 
 <img width="179" height="200" alt="bluer" src="https://github.com/user-attachments/assets/8232d1f8-4c4d-4b91-a668-622789d30749" />
+
+## Looker
+
+### Trivia
+-
+-
+-
+
+<img width="200" height="200" alt="looker" src="https://github.com/user-attachments/assets/6663ad82-b36b-455c-b0f4-c008ced4ef78" />
+
+## Starer
+
+### Trivia
+-
+-
+-
+
+<img width="200" height="200" alt="starer" src="https://github.com/user-attachments/assets/5709466c-823e-42f8-86d1-b74a65bd0658" />
+
+## Stronger
+
+### Trivia
+-
+-
+-
+
+<img width="200" height="200" alt="stronger" src="https://github.com/user-attachments/assets/5e0dc37c-6364-4f95-890d-430a89b25723" />
+
+## Silly Charler
+
+### Trivia
+-
+-
+-
+
+<img width="200" height="200" alt="silly charler" src="https://github.com/user-attachments/assets/6e970c14-bf99-41a1-bb84-5799810075d7" />
+
+## Lobber
+### Trivia
+-
+-
+-
+
+<img width="200" height="200" alt="lobber" src="https://github.com/user-attachments/assets/6a72ca42-3536-45bd-a919-c41564fda816" />
