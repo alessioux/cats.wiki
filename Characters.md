@@ -1,5 +1,5 @@
 ## Gato
-![alt](DJ.png)
+![alt](https://github.com/alessioux/cats/blob/main/gato.jpg)
 This is the main character of the game. It is a very low quality gray cat with a black nose and eyes, along with a barely visible body.
 ### Trivia
 -
